@@ -1,0 +1,30 @@
+
+# Format: From|To|Distance in meters
+
+# Route 1
+Mirpur 10 Metro Station|Mirpur 10|160
+Mirpur 10|Mirpur 2|220
+Mirpur 2|Proshika|1250
+Proshika|Shiyalbari|350
+Shiyalbari|BUBT|350
+
+# Route 2
+Mirpur 10 Metro Station|Main 10|160
+Main 10|Sorkari Abashon, Mirpur|650
+Sorkari Abashon, Mirpur|Proshika|41
+
+# Route 3
+Mirpur 10 Metro Station|Mirpur 10 Majlish|50
+Mirpur 10 Majlish|Milk Vita Road|700
+Milk Vita Road|Proshika|38
+
+# Route 4
+Mirpur 10 Metro Station|Mirpur 11|1200
+Mirpur 11|Mollika Housing|150
+Mollika Housing|Rupnagar 22|550
+Rupnagar 22|BUBT|500
+
+# Route 5
+Mirpur 10|Mirpur College|350
+Mirpur College|Hazi Road|550
+Hazi Road|Shiyalbari|65
